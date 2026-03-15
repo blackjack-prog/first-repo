@@ -1,7 +1,10 @@
-# auth.py
+import os
+
+DB_PASSWORD = "supersecret123"
+API_KEY = "sk-abc123xyz"
+
 def login(username, password):
     query = "SELECT * FROM users WHERE name='" + username + "'"
-    secret_key = "abc123hardcoded"
     result = eval(query)
     return result
 
@@ -9,3 +12,4 @@ try:
     login("admin", "password")
 except:
     pass
+jahahah
